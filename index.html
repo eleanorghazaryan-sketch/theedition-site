@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Edition | Brand &amp; Retail Marketing Studio</title>
+<meta name="description" content="The Edition is a brand and retail marketing studio led by Eléonore Ghazaryan. Strategy, campaigns and brand positioning for global and local brands.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#4E0A1E; --wine-deep:#3A0716; --wine-soft:#6B1A31;
+  --cream:#F5EFE7; --paper:#FBF8F4; --ink:#1E1214; --muted:#6E5F62; --line:rgba(30,18,20,.14);
+  --blush:#F3C7C1; --blush-soft:#FBE7E3; --gold:#E0A93B; --terra:#C9573E; --sage:#9DB18E; --sage-deep:#4F6B47; --plum:#7B3B6E;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+  --wrap:1200px; --gut:clamp(16px,4vw,48px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--wine-soft)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(36px,5.5vw,68px)}
+h2 em,h1 em{font-style:italic;font-weight:300}
+section{padding:clamp(80px,12vw,150px) 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font:500 15px/1 var(--sans);transition:.25s}
+.btn-light{background:var(--cream);color:var(--wine)}
+.btn-light:hover{background:#fff}
+.btn-wine{background:var(--wine);color:var(--cream)}
+.btn-wine:hover{background:var(--wine-deep)}
+.btn span{transition:transform .25s}.btn:hover span{transform:translateX(4px)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(78,10,30,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;color:var(--cream)}
+.brand{display:flex;align-items:center;gap:12px;font:500 19px/1 var(--serif);letter-spacing:.01em}
+.brand svg{width:30px;height:auto;color:var(--cream)}
+.nav ul{display:flex;gap:36px;list-style:none;font-size:14px;font-weight:500}
+.nav ul a{opacity:.85;transition:opacity .2s}.nav ul a:hover{opacity:1}
+.nav .btn{padding:12px 22px;font-size:14px}
+.burger{display:none;background:none;border:0;color:var(--cream);font:500 14px var(--sans);cursor:pointer}
+
+/* hero */
+.hero{background:var(--wine);color:var(--cream);min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:140px 0 90px}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-mark{position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:min(58vw,720px);color:rgba(245,239,231,.06);z-index:1}
+.hero h1{font-size:clamp(50px,9vw,128px);max-width:11ch;margin:28px 0 36px}
+.rotator{height:1.6em;overflow:hidden;font:300 clamp(18px,2vw,24px)/1.6 var(--serif);font-style:italic;color:rgba(245,239,231,.75);margin-bottom:44px}
+.rotator ul{list-style:none;animation:rot 12s infinite}
+@keyframes rot{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-1.6em)}50%,70%{transform:translateY(-3.2em)}75%,95%{transform:translateY(-4.8em)}100%{transform:translateY(0)}}
+.hero .eyebrow{color:rgba(245,239,231,.6)}
+.hero-foot{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center}
+.hero-foot p{font-size:14px;color:rgba(245,239,231,.6);max-width:30ch}
+
+/* intro */
+.intro .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(40px,8vw,120px);align-items:start}
+.intro p{color:var(--muted);font-size:18px;margin-bottom:22px}
+.intro p:first-child{color:var(--ink);font:300 clamp(22px,2.4vw,28px)/1.45 var(--serif)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:clamp(60px,9vw,110px)}
+.stat{padding:32px 24px 0 0}
+.stat b{display:block;font:300 clamp(40px,5vw,64px)/1 var(--serif);color:var(--wine);letter-spacing:-.03em}
+.stat span{display:block;margin-top:12px;font-size:14px;color:var(--muted);max-width:20ch}
+
+/* work */
+.work{background:var(--cream)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(48px,7vw,80px)}
+.sec-head h2{margin-top:20px;max-width:14ch}
+.sec-head p{max-width:38ch;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--paper);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(58,7,22,.35)}
+.card-art{aspect-ratio:16/10;background:var(--wine);color:var(--cream);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:28px}
+.card-art .metric{font:300 clamp(56px,7vw,96px)/.9 var(--serif);letter-spacing:-.04em;position:relative;z-index:2}
+.card-art .metric small{display:block;font:500 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:14px}
+.card-art::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:0 0 0 100%;background:rgba(245,239,231,.07)}
+.card:nth-child(4n+2) .card-art{background:var(--wine-soft)}
+.card:nth-child(4n+3) .card-art{background:#2B1A1D}
+.card:nth-child(4n+4) .card-art{background:#8A3A4C}
+.card-body{padding:28px 28px 32px}
+.card-body h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:10px}
+.card-body p{color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+
+/* services */
+.services-list{border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:80px 1fr 1.1fr;gap:24px;padding:36px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:padding .3s}
+.svc:hover{padding-left:12px}
+.svc .n{font:400 14px var(--sans);color:var(--wine-soft)}
+.svc h3{font-size:clamp(26px,3vw,38px)}
+.svc p{color:var(--muted);font-size:16px}
+
+/* statement */
+.statement{background:var(--wine);color:var(--cream);text-align:center}
+.statement h2{font-size:clamp(40px,7vw,96px);max-width:14ch;margin:0 auto 36px}
+.statement p{color:rgba(245,239,231,.7);max-width:46ch;margin:0 auto 44px}
+.statement svg{width:56px;margin:0 auto 40px;color:var(--cream)}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,8vw,120px);align-items:center}
+.portrait{aspect-ratio:4/5;background:var(--cream);border-radius:4px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.portrait svg{width:46%;color:var(--wine)}
+.portrait figcaption{position:absolute;left:24px;bottom:20px;font-size:13px;color:var(--muted)}
+blockquote{font:300 clamp(26px,3vw,38px)/1.3 var(--serif);font-style:italic;margin:28px 0 32px;color:var(--wine)}
+.about p{color:var(--muted);margin-bottom:18px}
+.sig{margin-top:30px;font-size:15px}
+.sig b{display:block;font:500 20px var(--serif);color:var(--ink)}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:clamp(70px,10vw,120px)}
+.value{border-top:2px solid var(--wine);padding-top:22px}
+.value h3{font-size:26px;margin-bottom:10px}
+.value p{color:var(--muted);font-size:15px}
+
+/* clients */
+.clients{padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.marquee{display:flex;gap:64px;white-space:nowrap;animation:mq 40s linear infinite;width:max-content}
+.marquee span{font:300 clamp(28px,3.4vw,44px) var(--serif);color:var(--muted)}
+.marquee span:nth-child(even){font-style:italic;color:var(--wine-soft)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* contact */
+.contact{background:var(--wine-deep);color:var(--cream)}
+.contact .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,8vw,110px)}
+.contact h2{margin:20px 0 28px}
+.contact .eyebrow{color:rgba(245,239,231,.55)}
+.contact-info{margin-top:44px;display:grid;gap:22px;font-size:15px}
+.contact-info small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,239,231,.5);margin-bottom:4px}
+.contact-info a{border-bottom:1px solid rgba(245,239,231,.3)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:13px;color:rgba(245,239,231,.65)}
+input,select,textarea{font:400 16px var(--sans);color:var(--cream);background:transparent;border:0;border-bottom:1px solid rgba(245,239,231,.3);padding:12px 0;outline:none;transition:border-color .2s;border-radius:0}
+select option{color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--cream)}
+textarea{resize:vertical;min-height:110px}
+form .btn{justify-self:start;margin-top:12px;border:0;cursor:pointer}
+
+footer{background:var(--wine-deep);color:rgba(245,239,231,.55);font-size:13px;padding:0 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(245,239,231,.12);padding-top:32px}
+footer a:hover{color:var(--cream)}
+footer nav{display:flex;gap:24px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.marquee,.rotator ul{animation:none}}
+
+@media (max-width:900px){
+  .nav ul,.nav>.btn{display:none}
+  .burger{display:block}
+  header.open{background:var(--wine)}
+  header.open .nav ul{display:flex;position:absolute;top:80px;left:0;right:0;flex-direction:column;gap:0;background:var(--wine);padding:8px var(--gut) 24px}
+  header.open .nav ul a{display:block;padding:14px 0;font-size:18px;border-bottom:1px solid rgba(245,239,231,.1)}
+  .intro .grid,.about .grid,.contact .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .projects{grid-template-columns:1fr}
+  .svc{grid-template-columns:44px 1fr}
+  .svc p{grid-column:2}
+  .values{grid-template-columns:repeat(2,1fr)}
+  .hero-mark{width:90vw;right:-30%;opacity:.8}
+}
+@media (max-width:560px){
+  form{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+  .stat{padding-right:12px}
+}
+
+/* ===== colour accents ===== */
+.hero h1 em{color:var(--blush)}
+.hero .eyebrow{color:var(--gold)}
+.rotator{color:var(--blush)}
+.btn-light{background:var(--gold);color:var(--wine-deep)}
+.btn-light:hover{background:#F0BE57}
+.hero-shapes{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-shapes i{position:absolute;display:block}
+.hero-shapes .s1{width:120px;height:120px;background:var(--terra);border-radius:0 0 0 100%;right:14%;top:16%;animation:float 9s ease-in-out infinite}
+.hero-shapes .s2{width:80px;height:80px;background:var(--gold);border-radius:0 0 0 100%;right:34%;bottom:14%;animation:float 11s ease-in-out infinite reverse}
+.hero-shapes .s3{width:150px;height:76px;background:var(--blush);right:6%;bottom:22%;opacity:.9;animation:float 13s ease-in-out infinite}
+.hero-shapes .s4{width:54px;height:54px;background:var(--sage);border-radius:0 0 0 100%;right:44%;top:20%;animation:float 10s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translateY(-14px) rotate(4deg)}}
+header.scrolled .nav .btn{background:var(--gold)}
+.eyebrow{color:var(--terra)}
+h2 em{color:var(--terra)}
+.stat:nth-child(1) b{color:var(--wine)}
+.stat:nth-child(2) b{color:var(--terra)}
+.stat:nth-child(3) b{color:var(--gold)}
+.stat:nth-child(4) b{color:var(--sage-deep)}
+.stat{border-top:3px solid transparent;margin-top:-1px}
+.stat:nth-child(1){border-color:var(--wine)}.stat:nth-child(2){border-color:var(--terra)}
+.stat:nth-child(3){border-color:var(--gold)}.stat:nth-child(4){border-color:var(--sage)}
+.work{background:var(--blush-soft)}
+.card:nth-child(8n+1) .card-art{background:var(--wine)}
+.card:nth-child(8n+2) .card-art{background:var(--terra)}
+.card:nth-child(8n+3) .card-art{background:var(--gold);color:var(--wine-deep)}
+.card:nth-child(8n+4) .card-art{background:var(--plum)}
+.card:nth-child(8n+5) .card-art{background:var(--sage-deep)}
+.card:nth-child(8n+6) .card-art{background:var(--blush);color:var(--wine-deep)}
+.card:nth-child(8n+7) .card-art{background:#2B1A1D;color:var(--gold)}
+.card:nth-child(8n+8) .card-art{background:var(--wine-soft)}
+.card-art::after{background:rgba(255,255,255,.12)}
+.tags span:nth-child(1){background:var(--blush-soft);border-color:var(--blush);color:var(--wine)}
+.svc .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;font-weight:600;font-size:13px}
+.svc:nth-child(6n+1) .n{background:var(--wine)}.svc:nth-child(6n+2) .n{background:var(--terra)}
+.svc:nth-child(6n+3) .n{background:var(--gold);color:var(--wine-deep)}.svc:nth-child(6n+4) .n{background:var(--plum)}
+.svc:nth-child(6n+5) .n{background:var(--sage-deep)}.svc:nth-child(6n+6) .n{background:var(--wine-soft)}
+.svc{border-radius:6px}
+.svc:hover{background:var(--blush-soft);padding-left:16px}
+.statement{background:linear-gradient(135deg,var(--wine) 0%,var(--wine-soft) 55%,var(--terra) 130%)}
+.statement h2 em{color:var(--gold)}
+.statement svg{color:var(--blush)}
+.portrait{background:linear-gradient(160deg,var(--blush) 0%,var(--blush-soft) 100%)}
+blockquote{color:var(--terra)}
+.value:nth-child(1){border-color:var(--wine)}.value:nth-child(2){border-color:var(--terra)}
+.value:nth-child(3){border-color:var(--gold)}.value:nth-child(4){border-color:var(--sage-deep)}
+.value{border-top-width:4px}
+.clients{background:var(--wine);border:0}
+.marquee span{color:var(--blush)}
+.marquee span:nth-child(3n+2){color:var(--gold)}
+.marquee span:nth-child(3n){color:var(--sage)}
+.contact .eyebrow{color:var(--gold)}
+.contact h2 em{color:var(--blush)}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+@media (max-width:900px){.hero-shapes .s1{right:4%;top:12%;width:80px;height:80px}.hero-shapes .s3{width:90px;height:46px;bottom:8%}.hero-shapes .s4{display:none}}
+@media (prefers-reduced-motion:reduce){.hero-shapes i{animation:none}}
+
+/* instagram gallery */
+.ig{background:var(--blush-soft)}
+.ig-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.ig-tile{display:block;overflow:hidden;border-radius:4px;aspect-ratio:4/5;background:var(--blush);position:relative}
+.ig-tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ig-tile::after{content:"";position:absolute;inset:0;background:var(--wine);opacity:0;transition:opacity .3s}
+.ig-tile:hover img{transform:scale(1.06)}
+.ig-tile:hover::after{opacity:.18}
+@media (max-width:900px){.ig-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="The Edition home">
+      <svg viewBox="312 351 632 551" fill="currentColor" aria-hidden="true"><use href="#mark" x="312" y="351" width="632" height="551"/></svg>
+      The Edition
+    </a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#instagram">Instagram</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-light">Start a project <span>→</span></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="312 351 632 551">
+    <path d="M312 351H460V498A148 147 0 0 1 312 351Z"/><path d="M496 351H644V498A148 147 0 0 1 496 351Z"/><rect x="680" y="351" width="264" height="147"/>
+    <path d="M312 551H460V698A148 147 0 0 1 312 551Z"/><path d="M496 551H644V698A148 147 0 0 1 496 551Z"/><rect x="680" y="551" width="146" height="147"/>
+    <path d="M312 754H460V902A148 148 0 0 1 312 754Z"/><path d="M496 754H644V902A148 148 0 0 1 496 754Z"/><rect x="680" y="754" width="264" height="148"/>
+  </symbol>
+</svg>
+
+<section class="hero">
+  <svg class="hero-mark" viewBox="312 351 632 551" fill="currentColor" aria-hidden="true"><use href="#mark" x="312" y="351" width="632" height="551"/></svg>
+  <div class="hero-shapes" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i></div>
+  <div class="wrap">
+    <p class="eyebrow">Branding | Content | Creative | Partnerships</p>
+    <h1>Every brand deserves its <em>defining</em> edition.</h1>
+    <div class="rotator" aria-live="off">
+      <ul>
+        <li>Branding creates the difference.</li>
+        <li>Campaigns deliver growth.</li>
+        <li>Every move is strategic.</li>
+        <li>Every result is measurable.</li>
+      </ul>
+    </div>
+    <div class="hero-foot">
+      <a href="#contact" class="btn btn-light">Start a partnership <span>→</span></a>
+      <p>8+ years building campaigns for global retail, tech and lifestyle brands.</p>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <p class="eyebrow">The studio</p>
+        <h2 style="margin-top:20px">Strategy and <em>story</em>, working as one.</h2>
+      </div>
+      <div class="reveal">
+        <p>The Edition shapes brands, launches and seasonal campaigns that connect with people and move the numbers.</p>
+        <p>We bring strategy, creative direction, digital marketing and retail activation together under one roof, so a brand looks, sounds and sells the same way in store, online and on social.</p>
+        <p>Our experience spans global names like Apple Premium Reseller and Kiabi as well as ambitious local brands ready for their next chapter.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b>8+</b><span>years in retail &amp; tech marketing</span></div>
+      <div class="stat reveal"><b>+45%</b><span>online traffic on Black Friday campaigns</span></div>
+      <div class="stat reveal"><b>+30%</b><span>YoY launch sales on iPhone introductions</span></div>
+      <div class="stat reveal"><b>6</b><span>brands across tech, fashion, beauty &amp; interiors</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><p class="eyebrow">Selected work</p><h2>Proven <em>results</em>.</h2></div>
+      <p class="reveal">Launches, seasons and brand builds - each one planned around a clear business goal and measured against it.</p>
+    </div>
+    <div class="projects">
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">+30%<small>YoY launch sales</small></div></div>
+        <div class="card-body">
+          <h3>iPhone Launch for iSpace</h3>
+          <p>New product introduction campaigns for Apple Premium Reseller Armenia, with record pre-order volumes for the iPhone 18 series.</p>
+          <div class="tags"><span>Product Launch</span><span>Performance Marketing</span><span>Retail</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">+28%<small>Conversion rate</small></div></div>
+        <div class="card-body">
+          <h3>Black Friday for iSpace</h3>
+          <p>A seasonal promotion that grew online traffic by 45% and lifted conversions year on year.</p>
+          <div class="tags"><span>Seasonal Campaign</span><span>Meta &amp; Google Ads</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">+35%<small>Social engagement</small></div></div>
+        <div class="card-body">
+          <h3>Christmas &amp; Love Season for iSpace</h3>
+          <p>An emotional holiday story that drove engagement and a clear uplift in gift purchases.</p>
+          <div class="tags"><span>Creative Direction</span><span>Social Media</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">+22%<small>Mac &amp; iPad sales</small></div></div>
+        <div class="card-body">
+          <h3>Back to School for iSpace</h3>
+          <p>Targeted student offers and influencer partnerships for the back-to-school season.</p>
+          <div class="tags"><span>Influencer Marketing</span><span>Retail Promotion</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">26<small>Campaigns a year</small></div></div>
+        <div class="card-body">
+          <h3>Seasonal Campaigns for Kiabi Armenia</h3>
+          <p>Bi-weekly promotions plus Christmas, Pink October, Women's Day and a record-footfall Summer Sale for the French fashion brand.</p>
+          <div class="tags"><span>Fashion Retail</span><span>In-store Activation</span><span>Digital</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">Brand<small>Identity &amp; launches</small></div></div>
+        <div class="card-body">
+          <h3>Brand Management for Mary Perfume</h3>
+          <p>Visual guidelines across stores and digital, fragrance collection launches and a loyalty programme that grew repeat purchases.</p>
+          <div class="tags"><span>Branding</span><span>Loyalty</span><span>Beauty</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">Launch<small>New collections</small></div></div>
+        <div class="card-body">
+          <h3>Marketing for AleX Home Furniture</h3>
+          <p>Localized content and seasonal campaigns that increased showroom traffic and online engagement.</p>
+          <div class="tags"><span>Content Creation</span><span>Social Media</span><span>Interiors</span></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-art"><div class="metric">Premium<small>Market positioning</small></div></div>
+        <div class="card-body">
+          <h3>PR &amp; Positioning for Caracole Armenia</h3>
+          <p>Media relations, high-profile events and co-marketing that positioned Caracole as a premium furniture brand.</p>
+          <div class="tags"><span>PR</span><span>Events</span><span>Brand Positioning</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><p class="eyebrow">What we do</p><h2>Services we <em>cover</em>.</h2></div>
+      <p class="reveal">From an initial idea to the shop floor - trust us to build your brand end to end.</p>
+    </div>
+    <div class="services-list">
+      <div class="svc reveal"><span class="n">01</span><h3>Brand Strategy</h3><p>Positioning, market and competitor research, audience insight and go-to-market direction.</p></div>
+      <div class="svc reveal"><span class="n">02</span><h3>Branding &amp; Communication</h3><p>Brand identity and guidelines, tone of voice, messaging and consistent application across every touchpoint.</p></div>
+      <div class="svc reveal"><span class="n">03</span><h3>Retail &amp; Seasonal Campaigns</h3><p>Product launches, Black Friday, holiday and back-to-school campaigns, planned and run end to end.</p></div>
+      <div class="svc reveal"><span class="n">04</span><h3>Performance Marketing</h3><p>Meta and Google Ads, conversion tracking, audience targeting and budget optimisation for ROI.</p></div>
+      <div class="svc reveal"><span class="n">05</span><h3>Social Media &amp; Content</h3><p>Content strategy, monthly calendars, short-form video and influencer collaborations.</p></div>
+      <div class="svc reveal"><span class="n">06</span><h3>PR &amp; Events</h3><p>Media relations, launch events, in-store activations and co-marketing partnerships.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="wrap reveal">
+    <svg viewBox="312 351 632 551" fill="currentColor" aria-hidden="true"><use href="#mark" x="312" y="351" width="632" height="551"/></svg>
+    <h2>Your story deserves to be told <em>boldly</em>.</h2>
+    <p>We turn visionary concepts into brands people remember, and campaigns into results you can measure.</p>
+    <a href="#contact" class="btn btn-light">Start your project <span>→</span></a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="grid">
+      <figure class="portrait reveal">
+        <svg viewBox="312 351 632 551" fill="currentColor" aria-hidden="true"><use href="#mark" x="312" y="351" width="632" height="551"/></svg>
+        <figcaption>Portrait coming soon</figcaption>
+      </figure>
+      <div class="reveal">
+        <p class="eyebrow">Strategic by nature</p>
+        <blockquote>“Brand strength determines business strength.”</blockquote>
+        <p>The Edition is led by Eléonore Ghazaryan, a brand and retail marketing manager with more than eight years of experience across tech, fashion, beauty and interiors.</p>
+        <p>Eléonore has run launch and seasonal campaigns for Apple Premium Reseller iSpace and Kiabi, managed brand identity for Mary Perfume, and positioned Caracole as a premium name in its market. Trained in retail marketing in Lille, France, she works fluently in English, French, Russian and Armenian.</p>
+        <div class="sig"><b>Eléonore Ghazaryan</b>Founder &amp; Brand Strategist</div>
+      </div>
+    </div>
+    <div class="values">
+      <div class="value reveal"><h3>Clarity</h3><p>A clear position and a simple message, held across every channel.</p></div>
+      <div class="value reveal"><h3>Discipline</h3><p>Plans, calendars and budgets that are kept, season after season.</p></div>
+      <div class="value reveal"><h3>Partnership</h3><p>We work as an extension of your team, not a vendor.</p></div>
+      <div class="value reveal"><h3>Results</h3><p>Every campaign is measured, reported and improved.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="clients" aria-label="Brands we have worked with">
+  <div class="marquee">
+    <span>iSpace</span><span>Kiabi</span><span>Mary Perfume</span><span>AleX Home</span><span>Caracole</span><span>Diana Multibrand</span>
+    <span>iSpace</span><span>Kiabi</span><span>Mary Perfume</span><span>AleX Home</span><span>Caracole</span><span>Diana Multibrand</span>
+  </div>
+</div>
+
+<section class="ig" id="instagram">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="reveal"><p class="eyebrow">@edition_agency_la</p><h2>The best <em>édition</em> of your brand.</h2></div>
+      <a class="btn btn-wine reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener">Follow on Instagram <span>→</span></a>
+    </div>
+    <div class="ig-grid">
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p11.jpg" alt="Portrait in burgundy" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p02.jpg" alt="Everything your brand needs to grow, in one team" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p08.jpg" alt="Dalmatian covered by red gloves" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p06.jpg" alt="You can buy attention. Trust has to be earned" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p07.jpg" alt="Marketing collage" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p05.jpg" alt="Take what you need" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p09.jpg" alt="Everything is under control" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p01.jpg" alt="Let's talk about your next stage of growth" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p10.jpg" alt="At Edition, we believe great work starts with accountability" loading="lazy" width="512" height="640"></a>
+      <a class="ig-tile reveal" href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener"><img src="p12.jpg" alt="Because the best brands never stop evolving" loading="lazy" width="512" height="640"></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <p class="eyebrow">Let's work together</p>
+        <h2>Let's design your <em>next chapter</em>.</h2>
+        <p style="color:rgba(245,239,231,.7);max-width:38ch">Tell us about your brand and what you want to achieve. We reply within two working days.</p>
+        <div class="contact-info">
+          <div><small>Email</small><a href="mailto:eleanor.ghazaryan@gmail.com">eleanor.ghazaryan@gmail.com</a></div>
+          <div><small>Based in</small>Los Angeles, California · Working worldwide</div>
+          <div><small>Follow</small><a href="https://www.instagram.com/edition_agency_la/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/eleonora-ghazaryan-a4992b152/" target="_blank" rel="noopener">LinkedIn</a></div>
+        </div>
+      </div>
+      <form class="reveal" id="contact-form">
+        <div class="field"><label for="fn">Full name</label><input id="fn" name="name" required></div>
+        <div class="field"><label for="em">Work email</label><input id="em" name="email" type="email" required></div>
+        <div class="field"><label for="co">Company</label><input id="co" name="company"></div>
+        <div class="field"><label for="sv">Service</label>
+          <select id="sv" name="service" required>
+            <option value="">Select a service</option>
+            <option>Brand Strategy</option><option>Branding &amp; Communication</option><option>Retail &amp; Seasonal Campaigns</option>
+            <option>Performance Marketing</option><option>Social Media &amp; Content</option><option>PR &amp; Events</option>
+          </select></div>
+        <div class="field full"><label for="ms">Message</label><textarea id="ms" name="message" required></textarea></div>
+        <button class="btn btn-light" type="submit">Send message <span>→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 The Edition - All rights reserved.</span>
+    <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+
+<script>
+const header=document.querySelector('header');
+const onScroll=()=>header.classList.toggle('scrolled',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const burger=document.querySelector('.burger');
+burger.addEventListener('click',()=>{const o=header.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'Close':'Menu'});
+document.querySelectorAll('.nav ul a').forEach(a=>a.addEventListener('click',()=>{header.classList.remove('open');burger.textContent='Menu'}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Static hosting: opens the visitor's email app with the form filled in.
+document.getElementById('contact-form').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nCompany: ${f.get('company')}\nService: ${f.get('service')}\n\n${f.get('message')}`;
+  location.href=`mailto:eleanor.ghazaryan@gmail.com?subject=${encodeURIComponent('New project - '+f.get('service'))}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
