@@ -13,7 +13,7 @@
 :root{
   --wine:#4E0A1E; --wine-deep:#3A0716; --wine-soft:#6B1A31;
   --cream:#F5EFE7; --paper:#FBF8F4; --ink:#1E1214; --muted:#6E5F62; --line:rgba(30,18,20,.14);
-  --blush:#F3C7C1; --blush-soft:#FBE7E3; --gold:#E0A93B; --terra:#C9573E; --sage:#9DB18E; --sage-deep:#4F6B47; --plum:#7B3B6E;
+  --blush:#E8CFC6; --blush-soft:#FBE7E3; --gold:#F1E6D6; --terra:#A8584A; --sage:#9DB18E; --sage-deep:#4F6B47; --plum:#7B3B6E;
   --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
   --wrap:1200px; --gut:clamp(16px,4vw,48px);
 }
@@ -175,7 +175,7 @@ footer nav{display:flex;gap:24px}
 .hero .eyebrow{color:var(--gold)}
 .rotator{color:var(--blush)}
 .btn-light{background:var(--gold);color:var(--wine-deep)}
-.btn-light:hover{background:#F0BE57}
+.btn-light:hover{background:#fff}
 .hero-shapes{position:absolute;inset:0;z-index:1;pointer-events:none}
 .hero-shapes i{position:absolute;display:block}
 .hero-shapes .s1{width:120px;height:120px;background:var(--terra);border-radius:0 0 0 100%;right:14%;top:16%;animation:float 9s ease-in-out infinite}
@@ -188,11 +188,11 @@ header.scrolled .nav .btn{background:var(--gold)}
 h2 em{color:var(--terra)}
 .stat:nth-child(1) b{color:var(--wine)}
 .stat:nth-child(2) b{color:var(--terra)}
-.stat:nth-child(3) b{color:var(--gold)}
+.stat:nth-child(3) b{color:var(--plum)}
 .stat:nth-child(4) b{color:var(--sage-deep)}
 .stat{border-top:3px solid transparent;margin-top:-1px}
 .stat:nth-child(1){border-color:var(--wine)}.stat:nth-child(2){border-color:var(--terra)}
-.stat:nth-child(3){border-color:var(--gold)}.stat:nth-child(4){border-color:var(--sage)}
+.stat:nth-child(3){border-color:var(--plum)}.stat:nth-child(4){border-color:var(--sage)}
 .work{background:var(--blush-soft)}
 .card:nth-child(8n+1) .card-art{background:var(--wine)}
 .card:nth-child(8n+2) .card-art{background:var(--terra)}
@@ -206,7 +206,7 @@ h2 em{color:var(--terra)}
 .tags span:nth-child(1){background:var(--blush-soft);border-color:var(--blush);color:var(--wine)}
 .svc .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;font-weight:600;font-size:13px}
 .svc:nth-child(6n+1) .n{background:var(--wine)}.svc:nth-child(6n+2) .n{background:var(--terra)}
-.svc:nth-child(6n+3) .n{background:var(--gold);color:var(--wine-deep)}.svc:nth-child(6n+4) .n{background:var(--plum)}
+.svc:nth-child(6n+3) .n{background:var(--blush);color:var(--wine-deep)}.svc:nth-child(6n+4) .n{background:var(--plum)}
 .svc:nth-child(6n+5) .n{background:var(--sage-deep)}.svc:nth-child(6n+6) .n{background:var(--wine-soft)}
 .svc{border-radius:6px}
 .svc:hover{background:var(--blush-soft);padding-left:16px}
@@ -216,7 +216,7 @@ h2 em{color:var(--terra)}
 .portrait{background:linear-gradient(160deg,var(--blush) 0%,var(--blush-soft) 100%)}
 blockquote{color:var(--terra)}
 .value:nth-child(1){border-color:var(--wine)}.value:nth-child(2){border-color:var(--terra)}
-.value:nth-child(3){border-color:var(--gold)}.value:nth-child(4){border-color:var(--sage-deep)}
+.value:nth-child(3){border-color:var(--plum)}.value:nth-child(4){border-color:var(--sage-deep)}
 .value{border-top-width:4px}
 .clients{background:var(--wine);border:0}
 .marquee span{color:var(--blush)}
@@ -290,6 +290,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .pj-more-wrap{text-align:center;margin-top:32px}
 .pj-more{border:0;cursor:pointer}
 .pj-more[hidden]{display:none}
+
 </style>
 </head>
 <body>
@@ -398,7 +399,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
         <div class="pj-body"><h3>LeVard Group</h3><p>Strategy, communication and digital across the group.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
       <article class="pj reveal" data-cat="ww">
-        <div class="pj-art" style="background:var(--gold);color:var(--wine-deep)"><b>360°</b><small>HoReCa &amp; Retail</small></div>
+        <div class="pj-art" style="background:var(--wine-deep);color:var(--gold)"><b>360°</b><small>HoReCa &amp; Retail</small></div>
         <div class="pj-body"><h3>Paul Armenia</h3><p>360° communication across cafés, retail and digital.</p><div class="pj-tags"><span>360° Communication</span></div></div>
       </article>
       <article class="pj reveal" data-cat="tech">
@@ -410,7 +411,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
         <div class="pj-body"><h3>Black Friday · iSpace</h3><p>+45% online traffic year on year.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
       <article class="pj reveal" data-cat="tech">
-        <div class="pj-art" style="background:var(--gold);color:var(--wine-deep)"><b>+35%</b><small>Engagement</small></div>
+        <div class="pj-art" style="background:var(--wine-deep);color:var(--gold)"><b>+35%</b><small>Engagement</small></div>
         <div class="pj-body"><h3>Christmas · iSpace</h3><p>A holiday story that lifted gift sales.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
       <article class="pj reveal" data-cat="tech">
