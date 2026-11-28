@@ -291,6 +291,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .pj-more{border:0;cursor:pointer}
 .pj-more[hidden]{display:none}
 
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;display:block}
+.portrait figcaption{left:0;right:0;bottom:0;padding:40px 24px 18px;background:linear-gradient(transparent,rgba(58,7,22,.75));color:var(--cream);font:italic 300 17px var(--serif)}
+.about .grid{align-items:center}
+.portrait{max-width:440px;width:100%;justify-self:center}
 </style>
 </head>
 <body>
@@ -470,8 +474,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
   <div class="wrap">
     <div class="grid">
       <figure class="portrait reveal">
-        <svg viewBox="312 351 632 551" fill="currentColor" aria-hidden="true"><use href="#mark" x="312" y="351" width="632" height="551"/></svg>
-        <figcaption>Portrait coming soon</figcaption>
+        <img src="portrait.jpg" alt="Eléonore Ghazaryan, founder of The Edition" width="348" height="502">
+        <figcaption>Experience quietly becomes grace.</figcaption>
       </figure>
       <div class="reveal">
         <p class="eyebrow">Strategic by nature</p>
