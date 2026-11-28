@@ -262,6 +262,34 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .ww-card:nth-child(5n+5) .card-art{background:var(--plum);color:var(--cream)}
 @media (max-width:1100px){.ww-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.ww-grid{grid-template-columns:1fr}}
+
+/* compact selected work */
+.pj-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pj-filters button{font:500 14px var(--sans);padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.pj-filters button span{color:var(--muted);font-weight:400;margin-left:4px}
+.pj-filters button:hover{border-color:var(--wine)}
+.pj-filters button.on{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.pj-filters button.on span{color:var(--blush)}
+.pj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pj{background:var(--paper);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.pj:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgba(58,7,22,.4)}
+.pj.hide{display:none}
+.pj-art{height:116px;padding:18px 20px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;color:var(--cream)}
+.pj-art::after{content:"";position:absolute;right:-34px;top:-34px;width:120px;height:120px;border-radius:0 0 0 100%;background:rgba(255,255,255,.12)}
+.pj-art b{font:300 36px/1 var(--serif);letter-spacing:-.03em;position:relative;z-index:1}
+.pj-art small{font:500 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:8px;position:relative;z-index:1}
+.pj-body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pj-body h3{font-size:20px;line-height:1.2}
+.pj-body p{font-size:14px;color:var(--muted);line-height:1.5;flex:1}
+.pj-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pj-tags span{font-size:11px;padding:4px 10px;border-radius:999px;background:var(--blush-soft);color:var(--wine)}
+@media (max-width:1100px){.pj-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:800px){.pj-grid{grid-template-columns:repeat(2,1fr);gap:10px}.pj-art{height:96px;padding:14px}.pj-art b{font-size:28px}.pj-body{padding:12px 14px 16px}.pj-body h3{font-size:17px}}
+@media (max-width:480px){.pj-body p{display:none}.pj-filters{flex-wrap:nowrap;overflow-x:auto;margin-left:calc(-1*var(--gut));margin-right:calc(-1*var(--gut));padding:0 var(--gut) 4px;scrollbar-width:none}.pj-filters button{flex:none}}
+.pj.more{display:none}
+.pj-more-wrap{text-align:center;margin-top:32px}
+.pj-more{border:0;cursor:pointer}
+.pj-more[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -341,120 +369,72 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
       <div class="reveal"><p class="eyebrow">Selected work</p><h2>Proven <em>results</em>.</h2></div>
       <p class="reveal">Launches, seasons and brand builds - each one planned around a clear business goal and measured against it.</p>
     </div>
-    <div class="projects">
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">+30%<small>YoY launch sales</small></div></div>
-        <div class="card-body">
-          <h3>iPhone Launch for iSpace</h3>
-          <p>New product introduction campaigns for Apple Premium Reseller Armenia, with record pre-order volumes for the iPhone 18 series.</p>
-          <div class="tags"><span>Product Launch</span><span>Performance Marketing</span><span>Retail</span></div>
-        </div>
+    <div class="pj-filters reveal" role="tablist" aria-label="Filter projects">
+      <button class="on" data-f="all">All <span>14</span></button>
+      <button data-f="ww">Worldwide <span>6</span></button>
+      <button data-f="tech">Retail &amp; Tech <span>4</span></button>
+      <button data-f="fashion">Fashion &amp; Beauty <span>2</span></button>
+      <button data-f="home">Interiors <span>2</span></button>
+    </div>
+    <div class="pj-grid">
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:#2B1A1D;color:var(--gold)"><b>Launch-ready</b><small>Entertainment</small></div>
+        <div class="pj-body"><h3>Full House - Landing Film</h3><p>Launch marketing, content and ads ahead of release.</p><div class="pj-tags"><span>Marketing</span><span>Content</span><span>Ads</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">+28%<small>Conversion rate</small></div></div>
-        <div class="card-body">
-          <h3>Black Friday for iSpace</h3>
-          <p>A seasonal promotion that grew online traffic by 45% and lifted conversions year on year.</p>
-          <div class="tags"><span>Seasonal Campaign</span><span>Meta &amp; Google Ads</span></div>
-        </div>
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:var(--terra);color:#fff"><b>On tour</b><small>Entertainment</small></div>
+        <div class="pj-body"><h3>Full House - World Tour</h3><p>City-by-city content and ads to drive ticket demand.</p><div class="pj-tags"><span>Marketing</span><span>Content</span><span>Ads</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">+35%<small>Social engagement</small></div></div>
-        <div class="card-body">
-          <h3>Christmas &amp; Love Season for iSpace</h3>
-          <p>An emotional holiday story that drove engagement and a clear uplift in gift purchases.</p>
-          <div class="tags"><span>Creative Direction</span><span>Social Media</span></div>
-        </div>
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:var(--sage-deep);color:var(--cream)"><b>360°</b><small>HoReCa</small></div>
+        <div class="pj-body"><h3>Irish Pub 26</h3><p>Brand, social, events and promotions in one story.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">+22%<small>Mac &amp; iPad sales</small></div></div>
-        <div class="card-body">
-          <h3>Back to School for iSpace</h3>
-          <p>Targeted student offers and influencer partnerships for the back-to-school season.</p>
-          <div class="tags"><span>Influencer Marketing</span><span>Retail Promotion</span></div>
-        </div>
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:var(--plum);color:var(--cream)"><b>360°</b><small>Lifestyle</small></div>
+        <div class="pj-body"><h3>KS Collective</h3><p>Positioning, content and campaigns built for growth.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">26<small>Campaigns a year</small></div></div>
-        <div class="card-body">
-          <h3>Seasonal Campaigns for Kiabi Armenia</h3>
-          <p>Bi-weekly promotions plus Christmas, Pink October, Women's Day and a record-footfall Summer Sale for the French fashion brand.</p>
-          <div class="tags"><span>Fashion Retail</span><span>In-store Activation</span><span>Digital</span></div>
-        </div>
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:var(--wine-soft);color:var(--cream)"><b>360°</b><small>Group brand</small></div>
+        <div class="pj-body"><h3>LeVard Group</h3><p>Strategy, communication and digital across the group.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">Brand<small>Identity &amp; launches</small></div></div>
-        <div class="card-body">
-          <h3>Brand Management for Mary Perfume</h3>
-          <p>Visual guidelines across stores and digital, fragrance collection launches and a loyalty programme that grew repeat purchases.</p>
-          <div class="tags"><span>Branding</span><span>Loyalty</span><span>Beauty</span></div>
-        </div>
+      <article class="pj reveal" data-cat="ww">
+        <div class="pj-art" style="background:var(--gold);color:var(--wine-deep)"><b>360°</b><small>HoReCa &amp; Retail</small></div>
+        <div class="pj-body"><h3>Paul Armenia</h3><p>360° communication across cafés, retail and digital.</p><div class="pj-tags"><span>360° Communication</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">Launch<small>New collections</small></div></div>
-        <div class="card-body">
-          <h3>Marketing for AleX Home Furniture</h3>
-          <p>Localized content and seasonal campaigns that increased showroom traffic and online engagement.</p>
-          <div class="tags"><span>Content Creation</span><span>Social Media</span><span>Interiors</span></div>
-        </div>
+      <article class="pj reveal" data-cat="tech">
+        <div class="pj-art" style="background:var(--wine);color:var(--cream)"><b>+30%</b><small>YoY launch sales</small></div>
+        <div class="pj-body"><h3>iPhone Launch · iSpace</h3><p>Record pre-orders for the iPhone 18 series.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
-      <article class="card reveal">
-        <div class="card-art"><div class="metric">Premium<small>Market positioning</small></div></div>
-        <div class="card-body">
-          <h3>PR &amp; Positioning for Caracole Armenia</h3>
-          <p>Media relations, high-profile events and co-marketing that positioned Caracole as a premium furniture brand.</p>
-          <div class="tags"><span>PR</span><span>Events</span><span>Brand Positioning</span></div>
-        </div>
+      <article class="pj reveal" data-cat="tech">
+        <div class="pj-art" style="background:var(--terra);color:#fff"><b>+28%</b><small>Conversion</small></div>
+        <div class="pj-body"><h3>Black Friday · iSpace</h3><p>+45% online traffic year on year.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="tech">
+        <div class="pj-art" style="background:var(--gold);color:var(--wine-deep)"><b>+35%</b><small>Engagement</small></div>
+        <div class="pj-body"><h3>Christmas · iSpace</h3><p>A holiday story that lifted gift sales.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="tech">
+        <div class="pj-art" style="background:var(--plum);color:var(--cream)"><b>+22%</b><small>Mac & iPad sales</small></div>
+        <div class="pj-body"><h3>Back to School · iSpace</h3><p>Student offers and influencer partnerships.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="fashion">
+        <div class="pj-art" style="background:var(--blush);color:var(--wine-deep)"><b>26</b><small>Campaigns a year</small></div>
+        <div class="pj-body"><h3>Kiabi Armenia</h3><p>Bi-weekly promotions and record Summer Sale.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="fashion">
+        <div class="pj-art" style="background:var(--wine-soft);color:var(--cream)"><b>Brand</b><small>Identity & loyalty</small></div>
+        <div class="pj-body"><h3>Mary Perfume</h3><p>Guidelines, fragrance launches, loyalty programme.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="home">
+        <div class="pj-art" style="background:var(--sage-deep);color:var(--cream)"><b>Launch</b><small>New collections</small></div>
+        <div class="pj-body"><h3>AleX Home Furniture</h3><p>Localized content that grew showroom traffic.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
+      </article>
+      <article class="pj reveal" data-cat="home">
+        <div class="pj-art" style="background:#2B1A1D;color:var(--gold)"><b>Premium</b><small>Positioning</small></div>
+        <div class="pj-body"><h3>Caracole Armenia</h3><p>PR, events and co-marketing for a premium brand.</p><div class="pj-tags"><span>360° Marketing</span></div></div>
       </article>
     </div>
-    <div class="worldwide">
-      <div class="sec-head" style="margin-bottom:40px">
-        <div class="reveal"><p class="eyebrow">Worldwide projects</p><h2>Stories told <em>worldwide</em>.</h2></div>
-        <p class="reveal">Film, entertainment, hospitality and lifestyle brands - each campaign built around a clear goal and carried across every channel.</p>
-      </div>
-      <div class="projects ww-grid">
-        <article class="card ww-card reveal">
-          <div class="card-art"><div class="metric">Launch-ready<small>Film launch</small></div></div>
-          <div class="card-body">
-            <h3>Full House - Landing Film</h3>
-            <p>Project marketing for the Full House landing film, from launch planning and content production to paid ads that built awareness and anticipation ahead of release.</p>
-            <div class="tags"><span>Project Marketing</span><span>Content</span><span>Ads</span></div>
-          </div>
-        </article>
-        <article class="card ww-card reveal">
-          <div class="card-art"><div class="metric">On tour<small>Multi-market</small></div></div>
-          <div class="card-body">
-            <h3>Full House - World Tour</h3>
-            <p>Marketing for the Full House world tour: city-by-city content, social campaigns and paid ads planned around each stop to drive ticket demand across markets.</p>
-            <div class="tags"><span>Marketing</span><span>Content</span><span>Ads</span></div>
-          </div>
-        </article>
-        <article class="card ww-card reveal">
-          <div class="card-art"><div class="metric">Full circle<small>360° marketing</small></div></div>
-          <div class="card-body">
-            <h3>Irish Pub 26</h3>
-            <p>360° marketing for Irish Pub 26, bringing brand, social media, content, events and promotions together into one consistent story that keeps guests coming back.</p>
-            <div class="tags"><span>Brand</span><span>Social</span><span>Content</span><span>Events</span></div>
-          </div>
-        </article>
-        <article class="card ww-card reveal">
-          <div class="card-art"><div class="metric">Brand-led<small>360° marketing</small></div></div>
-          <div class="card-body">
-            <h3>KS Collective</h3>
-            <p>360° marketing for KS Collective, connecting brand positioning, content, social and campaigns into a single strategy built around growth.</p>
-            <div class="tags"><span>Strategy</span><span>Brand</span><span>Content</span><span>Campaigns</span></div>
-          </div>
-        </article>
-        <article class="card ww-card reveal">
-          <div class="card-art"><div class="metric">Built to scale<small>360° marketing</small></div></div>
-          <div class="card-body">
-            <h3>LeVard Group</h3>
-            <p>360° marketing for LeVard Group, covering strategy, brand communication, digital campaigns and content across the group's businesses.</p>
-            <div class="tags"><span>Strategy</span><span>Digital</span><span>Content</span><span>Communication</span></div>
-          </div>
-        </article>
-      </div>
-    </div>
+    <div class="pj-more-wrap"><button class="pj-more btn btn-wine">Show all projects <span>↓</span></button></div>
   </div>
 </section>
 
@@ -588,6 +568,16 @@ document.getElementById('contact-form').addEventListener('submit',e=>{
   const body=`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nCompany: ${f.get('company')}\nService: ${f.get('service')}\n\n${f.get('message')}`;
   location.href=`mailto:eleanor.ghazaryan@gmail.com?subject=${encodeURIComponent('New project - '+f.get('service'))}&body=${encodeURIComponent(body)}`;
 });
+
+document.querySelectorAll('.pj-filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.pj-filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;document.querySelectorAll('.pj').forEach(c=>{c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f);c.classList.add('in')});
+  pjLimit(f==='all'&&!pjOpen);
+}));
+let pjOpen=false;
+function pjLimit(on){document.querySelectorAll('.pj').forEach((c,i)=>c.classList.toggle('more',on&&i>=8));document.querySelector('.pj-more').hidden=!on}
+document.querySelector('.pj-more').addEventListener('click',()=>{pjOpen=true;document.querySelectorAll('.pj').forEach(c=>c.classList.add('in'));pjLimit(false)});
+pjLimit(true);
 </script>
 </body>
 </html>
