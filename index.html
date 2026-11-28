@@ -237,6 +237,31 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
 .ig-tile:hover img{transform:scale(1.06)}
 .ig-tile:hover::after{opacity:.18}
 @media (max-width:900px){.ig-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
+
+/* worldwide projects */
+.worldwide{margin-top:clamp(80px,11vw,130px)}
+.ww-list{border-top:1px solid var(--line)}
+.ww{display:grid;grid-template-columns:60px 1.1fr 1.2fr 1fr;gap:24px;align-items:center;padding:30px 12px;border-bottom:1px solid var(--line);border-radius:6px;transition:background .3s}
+.ww:hover{background:var(--paper)}
+.ww-n{font:300 30px var(--serif);color:var(--terra)}
+.ww:nth-child(5n+2) .ww-n{color:var(--gold)}.ww:nth-child(5n+3) .ww-n{color:var(--plum)}
+.ww:nth-child(5n+4) .ww-n{color:var(--sage-deep)}.ww:nth-child(5n+5) .ww-n{color:var(--wine)}
+.ww h3{font-size:clamp(24px,2.6vw,32px)}
+.ww-sub{font:italic 300 17px var(--serif);color:var(--terra);margin-top:4px}
+.ww-desc{color:var(--muted);font-size:15px}
+.ww .tags{margin-top:0;justify-content:flex-end}
+@media (max-width:900px){.ww{grid-template-columns:44px 1fr;gap:10px 16px}.ww-desc,.ww .tags{grid-column:2;justify-content:flex-start}}
+
+.ww-grid{grid-template-columns:repeat(3,1fr)}
+.ww-card .card-art{aspect-ratio:16/11}
+.ww-card .card-art .metric{font-size:clamp(38px,4vw,56px);line-height:1}
+.ww-card:nth-child(5n+1) .card-art{background:#2B1A1D;color:var(--gold)}
+.ww-card:nth-child(5n+2) .card-art{background:var(--terra);color:#fff}
+.ww-card:nth-child(5n+3) .card-art{background:var(--sage-deep);color:var(--cream)}
+.ww-card:nth-child(5n+4) .card-art{background:var(--blush);color:var(--wine-deep)}
+.ww-card:nth-child(5n+5) .card-art{background:var(--plum);color:var(--cream)}
+@media (max-width:1100px){.ww-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.ww-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -381,6 +406,54 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold)}
           <div class="tags"><span>PR</span><span>Events</span><span>Brand Positioning</span></div>
         </div>
       </article>
+    </div>
+    <div class="worldwide">
+      <div class="sec-head" style="margin-bottom:40px">
+        <div class="reveal"><p class="eyebrow">Worldwide projects</p><h2>Stories told <em>worldwide</em>.</h2></div>
+        <p class="reveal">Film, entertainment, hospitality and lifestyle brands - each campaign built around a clear goal and carried across every channel.</p>
+      </div>
+      <div class="projects ww-grid">
+        <article class="card ww-card reveal">
+          <div class="card-art"><div class="metric">Launch-ready<small>Film launch</small></div></div>
+          <div class="card-body">
+            <h3>Full House - Landing Film</h3>
+            <p>Project marketing for the Full House landing film, from launch planning and content production to paid ads that built awareness and anticipation ahead of release.</p>
+            <div class="tags"><span>Project Marketing</span><span>Content</span><span>Ads</span></div>
+          </div>
+        </article>
+        <article class="card ww-card reveal">
+          <div class="card-art"><div class="metric">On tour<small>Multi-market</small></div></div>
+          <div class="card-body">
+            <h3>Full House - World Tour</h3>
+            <p>Marketing for the Full House world tour: city-by-city content, social campaigns and paid ads planned around each stop to drive ticket demand across markets.</p>
+            <div class="tags"><span>Marketing</span><span>Content</span><span>Ads</span></div>
+          </div>
+        </article>
+        <article class="card ww-card reveal">
+          <div class="card-art"><div class="metric">Full circle<small>360° marketing</small></div></div>
+          <div class="card-body">
+            <h3>Irish Pub 26</h3>
+            <p>360° marketing for Irish Pub 26, bringing brand, social media, content, events and promotions together into one consistent story that keeps guests coming back.</p>
+            <div class="tags"><span>Brand</span><span>Social</span><span>Content</span><span>Events</span></div>
+          </div>
+        </article>
+        <article class="card ww-card reveal">
+          <div class="card-art"><div class="metric">Brand-led<small>360° marketing</small></div></div>
+          <div class="card-body">
+            <h3>KS Collective</h3>
+            <p>360° marketing for KS Collective, connecting brand positioning, content, social and campaigns into a single strategy built around growth.</p>
+            <div class="tags"><span>Strategy</span><span>Brand</span><span>Content</span><span>Campaigns</span></div>
+          </div>
+        </article>
+        <article class="card ww-card reveal">
+          <div class="card-art"><div class="metric">Built to scale<small>360° marketing</small></div></div>
+          <div class="card-body">
+            <h3>LeVard Group</h3>
+            <p>360° marketing for LeVard Group, covering strategy, brand communication, digital campaigns and content across the group's businesses.</p>
+            <div class="tags"><span>Strategy</span><span>Digital</span><span>Content</span><span>Communication</span></div>
+          </div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
